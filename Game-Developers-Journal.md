@@ -28,12 +28,12 @@ All in all this project was a good experience. I learn a lot about unity in gene
 
 Space Shooter MindMap
 
-[[https://www.dropbox.com/s/dgvurpmmobhuyk8/SpaceShooter_MindMap.PNG?dl=0|alt=SpaceShooter]]
+![](https://www.dropbox.com/s/dgvurpmmobhuyk8/SpaceShooter_MindMap.PNG?dl=0)
 
 RPG MindMap
 
-[[https://www.dropbox.com/s/wcfr28ggqsicwmb/RPG_MindMap.PNG?dl=0|alt=RPG]]
+![](https://www.dropbox.com/s/wcfr28ggqsicwmb/RPG_MindMap.PNG?dl=0)
 
 Driving Game MindMap
 
-[[https://www.dropbox.com/s/4ut8gq41yt290gk/DrivingGame_MindMap.PNG?dl=0|alt=DrivingGame]]
+![](https://www.dropbox.com/s/4ut8gq41yt290gk/DrivingGame_MindMap.PNG?dl=0)
