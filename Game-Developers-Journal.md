@@ -32,7 +32,7 @@ Space Shooter MindMap
 
 RPG MindMap
 
-![RPG](https://drive.google.com/open?id=0B8sQwUmsJ8IMZ2ppWl9nZ3VHV1E)
+![RPG](https://www.dropbox.com/s/wcfr28ggqsicwmb/RPG_MindMap.PNG?dl=0)
 
 Driving Game MindMap
 
