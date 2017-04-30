@@ -22,3 +22,18 @@ On week 2 I started to work on main menu. First I made simple UI Desing (where t
 During the rest of the project I was working on audio and effects. My task was to find fitting audio effects/sounds to use in the game and make the necessary edits for example editing the white noise out and other stuff like that. It wasn't hard task because I have earlier experience in this field. I have played the guitar for a long time and I was in charge of mastering out bands songs and I also took a course on video game music last summer.
 
 All in all this project was a good experience. I learn a lot about unity in general and got more experience with sound editing. I also learned how to work in a group and what it takes for a group to succeed in the project. 
+
+
+**MindMaps**
+
+Space Shooter MindMap
+
+[[https://www.dropbox.com/s/dgvurpmmobhuyk8/SpaceShooter_MindMap.PNG?dl=0|alt=SpaceShooter]]
+
+RPG MindMap
+
+[[https://www.dropbox.com/s/wcfr28ggqsicwmb/RPG_MindMap.PNG?dl=0|alt=RPG]]
+
+Driving Game MindMap
+
+[[https://www.dropbox.com/s/4ut8gq41yt290gk/DrivingGame_MindMap.PNG?dl=0|alt=DrivingGame]]
